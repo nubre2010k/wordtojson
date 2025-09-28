@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lug'at → JSON</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lug‘at → JSON</h1>
+
+  <div>
+    <input id="wordInput" type="text" placeholder="So‘z kiriting" />
+    <button id="addWordBtn">Qo‘sh</button>
+  </div>
+
+  <div>
+    <button id="startMeaningBtn">Ma’no kiritishni boshlash</button>
+    <button id="clearListBtn">Ro‘yxatni tozalash</button>
+  </div>
+
+  <h3>So‘zlar ro‘yxati:</h3>
+  <div id="list"></div>
+
+  <div id="meaningSection" style="display:none;">
+    <h3>Ma’no kiritish</h3>
+    <p id="currentWord"></p>
+    <input id="meaningInput" type="text" placeholder="Ma’noni kiriting" />
+    <div>
+      <button id="prevBtn">⬅ Oldingi</button>
+      <button id="nextBtn">Keyingi ➡</button>
+    </div>
+  </div>
+
+  <h3>JSON preview</h3>
+  <pre id="jsonPreview">{}</pre>
+  <div>
+    <button id="copyBtn">📋 Copy</button>
+    <span id="copyMsg">✅ Nusxalandi!</span>
+  </div>
+  <br>
+  <button id="downloadBtn">JSON yuklab olish</button>
+  <script src="script.js"></script>
+</body>
+</html>
